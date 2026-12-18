@@ -1,0 +1,12 @@
+# juliamarshall-hq20 local ignores (85b351)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
+.mypy_cache/
